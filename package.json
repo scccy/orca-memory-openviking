@@ -1,0 +1,31 @@
+{
+  "name": "orca-memory-openviking",
+  "version": "0.1.0",
+  "description": "Zero-build pure ESM Orca external memory plugin for OpenViking (Manifest v2 / memoryProviders SPI).",
+  "type": "module",
+  "main": "./worker.mjs",
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scccy/orca-memory-openviking.git"
+  },
+  "scripts": {
+    "test": "node --test verify.mjs"
+  },
+  "files": [
+    "orca-plugin.json",
+    "worker.mjs",
+    "verify.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "orca",
+    "orca-plugin",
+    "memory-provider",
+    "openviking"
+  ],
+  "license": "MIT"
+}

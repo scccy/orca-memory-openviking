@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment / secrets (never commit OpenViking keys)
+.env*
+!.env.example
+
+# Tooling caches (this repo is zero-build: no dist/, no bundler output)
+node_modules/
+coverage/
+.orca/
+dist/
+*.tgz
